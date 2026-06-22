@@ -1,0 +1,6 @@
+{
+  "name": "Language Learner",
+  "description": "Duolingo-style language learning app featuring lessons, quiz, xp, streaks, and AI generated questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
